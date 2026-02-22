@@ -2,6 +2,8 @@
 
 4 specialized design agents that work as a collaborative team: Brand Strategist, UX Designer, Visual Designer, and UI Architect. They analyze, propose, and implement design decisions with WCAG compliance, structured briefs, and quality gates.
 
+**[Read the full guide and see it in action](https://ctrlship.dev/blog/design-agents-for-claude-code)**
+
 ## What's included
 
 ```
